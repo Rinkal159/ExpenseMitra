@@ -13,7 +13,7 @@
   - [About](#about)
   - [Features](#features)
   - [Technologies Used](#technologies-used)
-  - [📸 Screenshots](#-screenshots)
+  - [Screenshots](#screenshots)
   - [Function Overview](#function-overview)
     - [`index()`](#index)
     - [`add_expense()`](#add_expense)
@@ -61,7 +61,7 @@ ExpenseMitra is a web application built with Python and Flask that demonstrates 
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 ![ExpenseMitra Dashboard](screenshots/dashboard1.png "ExpenseMitra Dashboard")
 ![ExpenseMitra Dashboard](screenshots/dashboard2.png "ExpenseMitra Dashboard")
